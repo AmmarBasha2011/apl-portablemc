@@ -1,20 +1,20 @@
 {
-  "name": "portablemc",
-  "package": "portablemc",
-  "version": "1.0.0",
-  "title": "مكتبة portablemc — مكتبة portablemc للغة APL للغة APL",
-  "description": "مكتبة portablemc للغة APL. كلمات عربية للغة APL تلف حزمة portablemc.",
-  "entry": "portablemc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "portablemc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "portablemc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-portablemc"
+ "name": "portablemc",
+ "package": "portablemc",
+ "version": "1.0.0",
+ "title": "مكتبة portablemc للغة APL",
+ "description": "مكتبة portablemc للغة APL. كلمات عربية للغة APL تلف حزمة portablemc.",
+ "entry": "portablemc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "portablemc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "portablemc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-portablemc"
 }
